@@ -1,0 +1,2 @@
+e509b8ec84d851ef1c549f12342c60951c92388f217e365952cae6221b6c3fdd  Moseori10-v0.0.1.zip
+d1bd38cff22edebb28b40c30e372aadc5a8b5fd300b6ae0eb686da3cdf3dcbef  Moseori10-Web-v0.0.1.zip

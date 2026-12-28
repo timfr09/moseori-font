@@ -1,0 +1,9 @@
+Moseori10 and Moseori10 Emoji
+Copyright 2026 The Moseori Project Authors (https://github.com/timfr09/moseori-font)
+
+Moseori10 Emoji includes modified material from Noto Color Emoji 2.051.
+Noto Color Emoji, Copyright 2022 Google Inc.
+https://github.com/googlefonts/noto-emoji
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1.
+See OFL.txt for the license and Unicode.txt for the Unicode data notice.
