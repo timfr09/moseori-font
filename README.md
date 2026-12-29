@@ -4,9 +4,11 @@
 
 ![한글, 영문, 숫자, 코드와 이모지](previews/Moseori10-dark-20px.png)
 
-## v0.0.1 다운로드
+## v0.0.2 다운로드
 
-[전체 패키지](https://github.com/timfr09/moseori-font/blob/v0.0.1/releases/v0.0.1/Moseori10-v0.0.1.zip?raw=true) · [웹폰트만](https://github.com/timfr09/moseori-font/blob/v0.0.1/releases/v0.0.1/Moseori10-Web-v0.0.1.zip?raw=true) · [릴리즈 노트](https://github.com/timfr09/moseori-font/releases/tag/v0.0.1)
+[전체 패키지](https://github.com/timfr09/moseori-font/blob/v0.0.2/releases/v0.0.2/Moseori10-v0.0.2.zip?raw=true) · [웹폰트만](https://github.com/timfr09/moseori-font/blob/v0.0.2/releases/v0.0.2/Moseori10-Web-v0.0.2.zip?raw=true) · [릴리즈 노트](https://github.com/timfr09/moseori-font/releases/tag/v0.0.2)
+
+이번 버전에서는 꽃, 볼륨의 륨, 흄 등 [한글 45자](CHANGELOG.md)를 다듬었습니다.
 
 ## 글꼴 선택
 
